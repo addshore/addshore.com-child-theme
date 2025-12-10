@@ -1,0 +1,22 @@
+/* Keep the right-media block side by side above the mobile breakpoint */
+@media screen and (min-width: 768px) {
+    .wp-block-media-text.has-media-on-the-right.is-stacked-on-mobile {
+        display: flex !important;
+        align-items: center;
+        gap: 20px;
+        flex-direction: row;
+    }
+
+    .wp-block-media-text__content,
+    figure.wp-block-media-text__media {
+        flex: 1;
+        min-width: 0;
+    }
+
+    figure.wp-block-media-text__media img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+    }
+}
