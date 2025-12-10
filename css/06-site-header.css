@@ -1,0 +1,9 @@
+/* Restore the historical background image on the site header */
+.site-header {
+    background-image: url(https://addshore.com/wp-content/uploads/2015/11/cropped-2000px-Fuerteventura_sunset_leftrocks1.jpg);
+    background-size: cover;
+    background-position: center -40px;
+    background-repeat: no-repeat;
+    min-height: 200px;
+    color: #fff;
+}
