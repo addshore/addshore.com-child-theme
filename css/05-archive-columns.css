@@ -1,0 +1,9 @@
+/* Split the archive into two columns without breaking list items */
+.split-archives {
+    columns: 2;
+    column-gap: 40px;
+}
+.split-archives li {
+    break-inside: avoid-column;
+    page-break-inside: avoid;
+}
