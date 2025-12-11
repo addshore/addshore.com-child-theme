@@ -1,0 +1,5 @@
+/* Extra spacing between latest posts on home page */
+ul.wp-block-latest-posts__list.wp-block-latest-posts {
+    display: grid;
+    gap: 1em;
+}
