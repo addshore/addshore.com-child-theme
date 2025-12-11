@@ -1,0 +1,5 @@
+/* Extra sidebar spacing between top posts */
+.jetpack-top-posts-wrapper {
+    display: grid;
+    gap: 0.5em;
+}
