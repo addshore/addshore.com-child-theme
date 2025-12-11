@@ -1,0 +1,9 @@
+/* Keep links from going black when navigating back to a page */
+a:focus {
+    color: rgb(30, 115, 190);
+    text-decoration: none;
+}
+a:focus {
+    outline: 2px solid rgb(30, 115, 190);
+    outline-offset: 2px;
+}
