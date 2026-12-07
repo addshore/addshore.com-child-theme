@@ -1,0 +1,42 @@
+name: Build Additional CSS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build stylesheet
+        run: sh scripts/build-css.sh
+      - name: Show copyable CSS in the run summary
+        shell: bash
+        run: |
+          {
+            echo '### WordPress Additional CSS'
+            echo 'Copy the stylesheet below into **Appearance → Customize → Additional CSS**. This job never deploys anything.'
+            echo
+            if (( $(wc -c < dist/additional.css) < 900000 )); then
+              fence=$(python3 -c 'import pathlib, re; s=pathlib.Path("dist/additional.css").read_text(); print(chr(96) * (1 + max([2] + [len(m) for m in re.findall(chr(96)+"+", s)])))')
+              printf '%scss\n' "$fence"
+              cat dist/additional.css
+              printf '%s\n' "$fence"
+            else
+              echo 'Download the Additional CSS artifact for the full stylesheet.'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload stylesheet
+        uses: actions/upload-artifact@v4
+        with:
+          name: additional-css
+          path: dist/additional.css
+          if-no-files-found: error
