@@ -1,0 +1,44 @@
+/* Dark monospace for standalone code blocks, not inline code. */
+.entry-content pre.wp-block-code,
+.entry-content pre.wp-block-code code.hljs {
+    background: #161b22;
+    color: #e6edf3;
+    font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+    color-scheme: dark;
+}
+.entry-content pre.wp-block-code code {
+    background: transparent;
+    color: inherit;
+    font-family: inherit;
+}
+.entry-content pre.wp-block-code .hljs-keyword,
+.entry-content pre.wp-block-code .hljs-selector-tag,
+.entry-content pre.wp-block-code .hljs-literal { color: #ff7b72; }
+.entry-content pre.wp-block-code .hljs-string,
+.entry-content pre.wp-block-code .hljs-regexp,
+.entry-content pre.wp-block-code .hljs-meta-string,
+.entry-content pre.wp-block-code .hljs-doctag { color: #a5d6ff; }
+.entry-content pre.wp-block-code .hljs-title,
+.entry-content pre.wp-block-code .hljs-section,
+.entry-content pre.wp-block-code .hljs-type,
+.entry-content pre.wp-block-code .hljs-class { color: #d2a8ff; }
+.entry-content pre.wp-block-code .hljs-comment,
+.entry-content pre.wp-block-code .hljs-quote { color: #a0a9b5; }
+.entry-content pre.wp-block-code .hljs-number,
+.entry-content pre.wp-block-code .hljs-variable,
+.entry-content pre.wp-block-code .hljs-template-variable,
+.entry-content pre.wp-block-code .hljs-symbol,
+.entry-content pre.wp-block-code .hljs-bullet,
+.entry-content pre.wp-block-code .hljs-link,
+.entry-content pre.wp-block-code .hljs-meta { color: #79c0ff; }
+.entry-content pre.wp-block-code .hljs-attribute,
+.entry-content pre.wp-block-code .hljs-attr,
+.entry-content pre.wp-block-code .hljs-built_in,
+.entry-content pre.wp-block-code .hljs-builtin-name,
+.entry-content pre.wp-block-code .hljs-selector-class,
+.entry-content pre.wp-block-code .hljs-selector-id { color: #f2cc60; }
+.entry-content pre.wp-block-code .hljs-tag,
+.entry-content pre.wp-block-code .hljs-name { color: #7ee787; }
+.entry-content pre.wp-block-code .hljs-addition { color: #aff5b4; background: #033a16; }
+.entry-content pre.wp-block-code .hljs-deletion { color: #ffdcd7; background: #67060c; }
+.entry-content pre.wp-block-code mark { background: #30363d; color: inherit; }
