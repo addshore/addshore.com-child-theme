@@ -1,3 +1,15 @@
 figure.aligncenter {
     text-align: center;
 }
+
+/* Centre standalone Image blocks without overriding intentional floats. */
+.entry-content > figure.wp-block-image:not(.alignleft):not(.alignright) {
+    text-align: center;
+    margin-inline: auto;
+}
+
+.entry-content > figure.wp-block-image:not(.alignleft):not(.alignright) > img {
+    margin-inline: auto;
+    max-width: 100%;
+    height: auto;
+}
